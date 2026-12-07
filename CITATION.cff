@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite our paper."
+title: "CISHUHUC"
+authors:
+  - family-names: "Inácio"
+    given-names: "Marcio Lima"
+  - family-names: "Gonçalo Oliveira"
+    given-names: "Hugo"
+repository-code: "https://github.com/NLP-CISUC/CISHUHUC"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Attempting to Recognize Humor via One-Class Classification"
+  authors:
+    - family-names: "Inácio"
+      given-names: "Marcio Lima"
+    - family-names: "Gonçalo Oliveira"
+      given-names: "Hugo"
+  collection-title: "Proceedings of the Iberian Languages Evaluation Forum (IberLEF 2023)"
+  conference:
+    name: "IberLEF 2023"
+    city: "Jaén"
+  publisher:
+    name: "CEUR-WS.org"
+  volume: 3496
+  year: 2023
+  month: 9
+  url: "https://ceur-ws.org/Vol-3496/huhu-paper4.pdf"
