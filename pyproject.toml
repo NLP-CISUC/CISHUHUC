@@ -1,0 +1,33 @@
+[project]
+name = "CISHUHUC"
+version = "0.1.0"
+requires-python = "==3.10.*"
+dependencies = [
+    "ipywidgets>=8.1.9",
+    "jupyterlab>=4.6.7",
+    "matplotlib>=3.10.9",
+    "numpy<2",
+    "pandas==1.5.3",
+    "scikit-learn==1.2.2",
+    "sentence-transformers==2.2.2",
+    "simpletransformers==0.63.9",
+    "torch==2.0.0+cu118",
+    "torchaudio==2.0.1+cu118",
+    "torchvision==0.15.1+cu118",
+    "transformers==4.28.1",
+]
+
+[[tool.uv.index]]
+name="pytorch-cu118"
+url = "https://download.pytorch.org/whl/cu118"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu118" }
+torchvision = { index = "pytorch-cu118" }
+torchaudio = { index = "pytorch-cu118" }
+
+[dependency-groups]
+dev = [
+    "pynvml>=13.0.1",
+]

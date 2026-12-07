@@ -1,0 +1,61 @@
+% Please add the following required packages to your document preamble:
+% \usepackage{booktabs}
+\begin{table}[]
+\begin{tabular}{@{}ll@{}}
+\toprule
+\multicolumn{1}{c}{Model}                                                            & \multicolumn{1}{c}{F1}                          \\ \midrule
+\multicolumn{1}{|l|}{albert-base-spanish}                                            & \multicolumn{1}{r|}{0.73}                       \\ \midrule
+\multicolumn{1}{|l|}{mBERT}                                                          & \multicolumn{1}{r|}{0.77}                       \\ \midrule
+\multicolumn{1}{|l|}{BETO}                                                           & \multicolumn{1}{r|}{0.77}                       \\ \midrule
+\multicolumn{1}{|l|}{RobertaBNE}                                                     & \multicolumn{1}{r|}{0.76}                       \\ \midrule
+\multicolumn{1}{|l|}{RoBERTuito}                                                     & \multicolumn{1}{r|}{0.68}                       \\ \midrule
+\multicolumn{2}{|c|}{Grover and Goel (2019) - Hard voting}                                                                             \\ \midrule
+\multicolumn{1}{|l|}{albert-base-spanish + BETO + RobertaBNE}                        & \multicolumn{1}{r|}{0.79}                       \\ \midrule
+\multicolumn{1}{|l|}{All five models}                                                & \multicolumn{1}{r|}{0.77}                       \\ \midrule
+\multicolumn{2}{|c|}{Soft voting}                                                                                                      \\ \midrule
+\multicolumn{1}{|l|}{albert-base-spanish + mBERT + BETO}                             & \multicolumn{1}{l|}{0.79}                       \\ \midrule
+\multicolumn{1}{|l|}{albert-base-spanish + BETO + RobertaBNE}                        & \multicolumn{1}{l|}{0.79}                       \\ \midrule
+\multicolumn{1}{|l|}{All five models}                                                & \multicolumn{1}{l|}{0.78}                       \\ \midrule
+\multicolumn{2}{|c|}{SVM for Classification}                                                                                           \\ \midrule
+\multicolumn{1}{|l|}{TF-IDF as text representation}                                  & \multicolumn{1}{l|}{0.65}                       \\ \midrule
+\multicolumn{1}{|l|}{BETO as text representation}                                    & \multicolumn{1}{l|}{0.71}                       \\ \midrule
+\multicolumn{1}{|l|}{RoBERTuito as text representation}                              & \multicolumn{1}{l|}{0.71}                       \\ \midrule
+\multicolumn{2}{|c|}{\begin{tabular}[c]{@{}c@{}}One-class SVM for Novelty detection\\ \\ TF-IDF as text representation\end{tabular}}   \\ \midrule
+\multicolumn{1}{|l|}{Non-humor as novelty (train on humor)}                          & \multicolumn{1}{l|}{0.38}                       \\ \midrule
+\multicolumn{1}{|l|}{Humor as novelty (train on non-humor)}                          & \multicolumn{1}{l|}{0.69}                       \\ \midrule
+\multicolumn{2}{c}{\begin{tabular}[c]{@{}c@{}}One-class SVM for Novelty detection\\ \\ BETO as text representation\end{tabular}}       \\ \midrule
+\multicolumn{1}{|l|}{Non-humor as novelty (train on humor)}                          & \multicolumn{1}{l|}{0.37}                       \\ \midrule
+\multicolumn{1}{|l|}{Humor as novelty (train on non-humor)}                          & \multicolumn{1}{l|}{0.62}                       \\ \midrule
+\multicolumn{2}{c}{\begin{tabular}[c]{@{}c@{}}One-class SVM for Novelty detection\\ \\ Robertuito as text representation\end{tabular}} \\
+Non-humor as novelty (train on humor)                                                & 0.49                                            \\
+Humor as novelty (train on non-humor)                                                & 0.60                                            \\ \bottomrule
+\end{tabular}
+\end{table}
+
+|                                  Model                                 |  F1  |
+|:----------------------------------------------------------------------:|:----:|
+| albert-base-spanish                                                    | 0.73 |
+| mBERT                                                                  | 0.77 |
+| BETO                                                                   | 0.77 |
+| RobertaBNE                                                             | 0.76 |
+| RoBERTuito                                                             | 0.68 |
+|                  Grover and Goel (2019) - Hard voting                  |      |
+| albert-base-spanish + BETO + RobertaBNE                                | 0.79 |
+| All five models                                                        | 0.77 |
+|                               Soft voting                              |      |
+| albert-base-spanish + mBERT + BETO                                     | 0.79 |
+| albert-base-spanish + BETO + RobertaBNE                                | 0.79 |
+| All five models                                                        | 0.78 |
+|                         SVM for Classification                         |      |
+| TF-IDF as text representation                                          | 0.65 |
+| BETO as text representation                                            | 0.71 |
+| RoBERTuito as text representation                                      | 0.71 |
+|   One-class SVM for Novelty detection  TF-IDF as text representation   |      |
+| Non-humor as novelty (train on humor)                                  | 0.38 |
+| Humor as novelty (train on non-humor)                                  | 0.69 |
+|    One-class SVM for Novelty detection  BETO as text representation    |      |
+| Non-humor as novelty (train on humor)                                  | 0.37 |
+| Humor as novelty (train on non-humor)                                  | 0.62 |
+| One-class SVM for Novelty detection  Robertuito as text representation |      |
+| Non-humor as novelty (train on humor)                                  | 0.49 |
+| Humor as novelty (train on non-humor)                                  | 0.60 |
