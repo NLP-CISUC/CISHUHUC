@@ -1,6 +1,7 @@
 data/
 cache_dir/
 runs/
+models/
 
 .ipynb_checkpoints
 
